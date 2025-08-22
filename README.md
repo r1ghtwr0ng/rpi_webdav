@@ -32,11 +32,6 @@ docker run -d --name webdav \
   -v /local/backup/dir:/www/dav \
   -v ./webdav.user:/config/webdav.user:ro \
   alpine-webdav
-docker run -d --name webdav \
-  -p 8080:80 \
-  -v /local/backup/dir:/www/dav \
-  -v ./webdav.user:/config/webdav.user:ro \
-  alpine-webdav
 ```
 
 And Bob's your uncle.
